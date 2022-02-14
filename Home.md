@@ -1,1 +1,1 @@
-Welcome to the plantuml wiki!
+[[/out/test.png|alt=test]]
